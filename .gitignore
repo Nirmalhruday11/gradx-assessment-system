@@ -1,0 +1,42 @@
+# === Backend ===
+server/target/
+server/*.jar
+server/.mvn/wrapper/maven-wrapper.jar
+*.class
+
+# === Frontend ===
+client/node_modules/
+client/dist/
+client/.env
+client/.env.production
+
+# === IDE ===
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Secrets ===
+server/src/main/resources/firebase-service-account.json
+.env
+
+# === Logs (keep out of repo) ===
+*.log
+*.txt
+!README.md
+
+# === Large binaries ===
+*.jar
+*.zip
+firestore-emulator.jar
+
+# === Temp/debug artifacts ===
+unzipped_AES/
+unzipped_vbit/
+META-INF/
+[Help

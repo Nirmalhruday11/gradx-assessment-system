@@ -1,0 +1,8 @@
+The string is missing the terminator: 
+".
+    + CategoryInfo          : ParserEr 
+   ror: (:) [], ParentContainsErrorRe  
+  cordException
+    + FullyQualifiedErrorId : Terminat 
+   orExpectedAtEndOfString
+ 
